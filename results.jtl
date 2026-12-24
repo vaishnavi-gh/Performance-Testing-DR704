@@ -1,0 +1,17 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1798026215180,1387,GET USER REQ  | Positive,200,OK,Thread Group | Baseline TEST 1-1,text,true,,2599,128,1,1,https://dummyjson.com/products/1,1377,0,1326
+1798026216573,681,GET USER REQ | Negative case,404,Not Found,Thread Group | Baseline TEST 1-1,text,false,,1090,131,1,1,https://dummyjson.com/products/9999,681,0,0
+1798026217256,610,POST Request | edge ,429,Too Many Requests,Thread Group | Baseline TEST 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[429]]]
+
+****** comparison: [[[201]]]
+
+/",857,210,1,1,https://dummyjson.com/products/add,610,0,0
+1798026217868,608,POST Request | positive,429,Too Many Requests,Thread Group | Baseline TEST 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[429]]]
+
+****** comparison: [[[201]]]
+
+/",849,247,1,1,https://dummyjson.com/products/add,608,0,0
