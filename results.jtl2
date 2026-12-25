@@ -1,0 +1,28 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1798177242545,1758,HTTP Request,200,OK,Thread Group 2-1,text,true,,7228,594,1,2,https://parabank.parasoft.com/parabank/index.htm,1755,0,773
+1798177244307,481,Parabank Login | Post,200,OK,Thread Group 2-1,text,true,,4659,712,1,2,https://parabank.parasoft.com/parabank/login.htm,480,0,0
+1798177244790,443,HTTP Request post,200,OK,Thread Group 2-1,text,true,,4659,727,1,2,https://parabank.parasoft.com/parabank/login.htm,442,0,0
+1798177245240,381,HTTP Request,200,OK,Thread Group 2-1,text,true,,7228,594,1,2,https://parabank.parasoft.com/parabank/index.htm,379,0,0
+1798177245623,600,Parabank Login | Post,200,OK,Thread Group 2-1,text,true,,4659,712,1,2,https://parabank.parasoft.com/parabank/login.htm,600,0,0
+1798177246225,295,HTTP Request post,200,OK,Thread Group 2-1,text,true,,4659,727,1,2,https://parabank.parasoft.com/parabank/login.htm,294,0,0
+1798177246523,330,HTTP Request,200,OK,Thread Group 2-1,text,true,,7228,594,1,2,https://parabank.parasoft.com/parabank/index.htm,329,0,0
+1798177246855,302,Parabank Login | Post,200,OK,Thread Group 2-1,text,true,,4659,712,1,2,https://parabank.parasoft.com/parabank/login.htm,302,0,0
+1798177247158,389,HTTP Request post,200,OK,Thread Group 2-1,text,true,,4659,727,1,2,https://parabank.parasoft.com/parabank/login.htm,389,0,0
+1798177256797,2344,https://parabank.parasoft.com/parabank/openaccount.htm,500,Internal Server Error,Thread Group 1-1,text,false,,5732,540,1,1,https://parabank.parasoft.com/parabank/openaccount.htm,2343,0,1485
+1798177260516,389,https://parabank.parasoft.com/parabank/overview.htm,500,Internal Server Error,Thread Group 1-1,text,false,,4681,590,1,1,https://parabank.parasoft.com/parabank/overview.htm,388,0,0
+1798177262723,669,https://parabank.parasoft.com/parabank/transfer.htm,500,Internal Server Error,Thread Group 1-1,text,false,,4681,590,1,1,https://parabank.parasoft.com/parabank/transfer.htm,668,0,0
+1798177263393,361,Parabank Login,200,OK,Thread Group 1-1,text,true,,4659,712,1,1,https://parabank.parasoft.com/parabank/login.htm,360,0,0
+1798177242453,3763,Test,,"Number of samples in transaction : 4, number of failing samples : 3",Thread Group 1-1,,false,,19753,2432,1,1,null,3759,17539,1485
+1798177263755,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: unknown protocol: htps,Thread Group 1-1,text,false,,861,0,1,1,null,0,0,0
+1798177278081,711,https://parabank.parasoft.com/parabank/openaccount.htm,500,Internal Server Error,Thread Group 1-1,text,false,,6989,540,1,1,https://parabank.parasoft.com/parabank/openaccount.htm,710,0,0
+1798177280166,473,https://parabank.parasoft.com/parabank/overview.htm,500,Internal Server Error,Thread Group 1-1,text,false,,4681,590,1,1,https://parabank.parasoft.com/parabank/overview.htm,472,0,0
+1798177282451,367,https://parabank.parasoft.com/parabank/transfer.htm,500,Internal Server Error,Thread Group 1-1,text,false,,4681,590,1,1,https://parabank.parasoft.com/parabank/transfer.htm,367,0,0
+1798177282821,611,Parabank Login,200,OK,Thread Group 1-1,text,true,,4659,712,1,1,https://parabank.parasoft.com/parabank/login.htm,611,0,0
+1798177263757,2162,Test,,"Number of samples in transaction : 4, number of failing samples : 3",Thread Group 1-1,,false,,21010,2432,1,1,null,2160,17513,0
+1798177283434,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: unknown protocol: htps,Thread Group 1-1,text,false,,861,0,1,1,null,0,0,0
+1798177297759,813,https://parabank.parasoft.com/parabank/openaccount.htm,500,Internal Server Error,Thread Group 1-1,text,false,,5732,540,1,1,https://parabank.parasoft.com/parabank/openaccount.htm,813,0,0
+1798177299947,351,https://parabank.parasoft.com/parabank/overview.htm,500,Internal Server Error,Thread Group 1-1,text,false,,4681,590,1,1,https://parabank.parasoft.com/parabank/overview.htm,350,0,0
+1798177302117,1306,https://parabank.parasoft.com/parabank/transfer.htm,500,Internal Server Error,Thread Group 1-1,text,false,,4681,590,1,1,https://parabank.parasoft.com/parabank/transfer.htm,1306,0,0
+1798177303424,1068,Parabank Login,200,OK,Thread Group 1-1,text,true,,5913,712,1,1,https://parabank.parasoft.com/parabank/login.htm,1067,0,0
+1798177283434,3538,Test,,"Number of samples in transaction : 4, number of failing samples : 3",Thread Group 1-1,,false,,21007,2432,1,1,null,3536,17520,0
+1798177304493,0,,Non HTTP response code: java.net.MalformedURLException,Non HTTP response message: unknown protocol: htps,Thread Group 1-1,text,false,,861,0,1,1,null,0,0,0
